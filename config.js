@@ -1,6 +1,6 @@
 const config = {
   restaurantName: "Gourmet Bites",
-  whatsappNumber: "1234567890", // Format: International format without symbols
+  whatsappNumber: "01205226650", // Format: International format without symbols
   phoneNumber: "+1 (212) 555-0198",
   address: "123 Culinary Avenue, Gastronomy District, New York, NY 10001",
   openingHours: [
