@@ -17,7 +17,7 @@
     <nav id="navbar">
         <div class="container nav-container">
             <div class="logo">
-                <a href="#">GOURMET <span>BITES</span></a>
+                <a href="#" id="restaurant-logo"></a>
             </div>
             <ul class="nav-links">
                 <li><a href="#home">Home</a></li>
@@ -25,7 +25,7 @@
                 <li><a href="#menu">Menu</a></li>
                 <li><a href="#reviews">Reviews</a></li>
                 <li><a href="#contact">Contact</a></li>
-                <li><a href="https://wa.me/1234567890" class="btn-gold nav-cta" target="_blank">Book Now</a></li>
+                <li><a href="#" class="btn-gold nav-cta wa-link" target="_blank">Book Now</a></li>
             </ul>
             <div class="menu-toggle">
                 <i class="fas fa-bars"></i>
@@ -36,11 +36,11 @@
     <!-- Hero Section -->
     <section id="home" class="hero">
         <div class="hero-content container">
-            <h1 class="fade-in">Exquisite Flavors, <br><span>Timeless Elegance</span></h1>
+            <h1 class="fade-in" id="hero-title">Exquisite Flavors, <br><span>Timeless Elegance</span></h1>
             <p class="fade-in delay-1">Experience the pinnacle of fine dining where every bite tells a story of passion and precision.</p>
             <div class="hero-btns fade-in delay-2">
                 <a href="#menu" class="btn-gold">View Menu</a>
-                <a href="https://wa.me/1234567890" class="btn-outline" target="_blank"><i class="fab fa-whatsapp"></i> Reserve via WhatsApp</a>
+                <a href="#" class="btn-outline wa-link" target="_blank"><i class="fab fa-whatsapp"></i> Reserve via WhatsApp</a>
             </div>
         </div>
     </section>
@@ -49,12 +49,12 @@
     <section id="about" class="about section-padding">
         <div class="container grid-2">
             <div class="about-img">
-                <img src="https://images.unsplash.com/photo-1550966841-3ee71448744c?auto=format&fit=crop&q=80&w=800" alt="Our Chef" class="reveal">
+                <img src="https://images.unsplash.com/photo-1550966841-3ee71448744c?auto=format&fit=crop&q=80&w=800" alt="Dining Ambience" class="reveal">
             </div>
             <div class="about-text">
                 <h2 class="section-title">Our Heritage</h2>
-                <p>Founded on the principles of culinary excellence and impeccable service, Gourmet Bites has been a beacon of fine dining since 2010. We source the finest seasonal ingredients from local artisans to create dishes that are as beautiful as they are delicious.</p>
-                <p>Our kitchen is led by Chef Julian Vane, whose innovative approach to traditional techniques has earned us numerous accolades and a loyal following of food connoisseurs.</p>
+                <p>Founded on principles of culinary excellence and impeccable service, <span id="about-name">our restaurant</span> has established a reputation for fine dining. We source the finest seasonal ingredients from local artisans to create dishes that are as beautiful as they are delicious.</p>
+                <p>Our dedicated culinary team brings passion, creativity, and precision to every plate, crafting a memorable dining experience for every guest who walks through our doors.</p>
                 <a href="#" class="btn-text">Learn More &rarr;</a>
             </div>
         </div>
@@ -65,43 +65,10 @@
         <div class="container">
             <h2 class="section-title text-center">Featured Dishes</h2>
             <p class="section-subtitle text-center">A curated selection of our chef's favorites</p>
+            <p class="sample-label text-center">[Demo Content — Customize in config.js]</p>
 
-            <div class="menu-grid">
-                <!-- Dish 1 -->
-                <div class="menu-card">
-                    <div class="menu-card-img">
-                        <img src="https://images.unsplash.com/photo-1541529086526-db283c563270?auto=format&fit=crop&q=80&w=800" alt="Truffle Infused Garden Salad">
-                    </div>
-                    <div class="menu-card-content">
-                        <h3>Truffle Infused Garden Salad</h3>
-                        <p>Seasonal greens, heirloom tomatoes, and shaved black truffles with a balsamic glaze.</p>
-                        <span class="price">$18.00</span>
-                    </div>
-                </div>
-
-                <!-- Dish 2 -->
-                <div class="menu-card">
-                    <div class="menu-card-img">
-                        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&q=80&w=800" alt="Wagyu Ribeye Steak">
-                    </div>
-                    <div class="menu-card-content">
-                        <h3>Wagyu Ribeye Steak</h3>
-                        <p>Grade A5 Wagyu beef served with garlic mashed potatoes and roasted seasonal vegetables.</p>
-                        <span class="price">$65.00</span>
-                    </div>
-                </div>
-
-                <!-- Dish 3 -->
-                <div class="menu-card">
-                    <div class="menu-card-img">
-                        <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&q=80&w=800" alt="Chocolate Lava Symphony">
-                    </div>
-                    <div class="menu-card-content">
-                        <h3>Chocolate Lava Symphony</h3>
-                        <p>Rich dark chocolate cake with a molten center, served with Madagascan vanilla bean gelato.</p>
-                        <span class="price">$14.00</span>
-                    </div>
-                </div>
+            <div class="menu-grid" id="menu-grid">
+                <!-- Populated dynamically via config.js -->
             </div>
         </div>
     </section>
@@ -110,7 +77,7 @@
     <section id="reviews" class="reviews section-padding">
         <div class="container">
             <h2 class="section-title text-center">Guest Experiences</h2>
-            <p class="sample-label text-center">[Sample Reviews]</p>
+            <p class="sample-label text-center">[Demo Content — Replace with real client testimonials]</p>
 
             <div class="reviews-grid">
                 <div class="review-item">
@@ -121,7 +88,7 @@
                         <i class="fas fa-star"></i>
                         <i class="fas fa-star"></i>
                     </div>
-                    <p>"An absolutely divine evening. The Wagyu steak was cooked to perfection, and the atmosphere is unmatched."</p>
+                    <p>"An absolutely divine evening. The dishes were cooked to perfection, and the atmosphere is unmatched."</p>
                     <div class="reviewer">- Sophia Reynolds</div>
                 </div>
                 <div class="review-item">
@@ -132,7 +99,7 @@
                         <i class="fas fa-star"></i>
                         <i class="fas fa-star"></i>
                     </div>
-                    <p>"The attention to detail in every dish is remarkable. Gourmet Bites is truly a gem for fine dining enthusiasts."</p>
+                    <p>"The attention to detail in every plate is remarkable. Truly a gem for fine dining enthusiasts."</p>
                     <div class="reviewer">- Marcus Sterling</div>
                 </div>
                 <div class="review-item">
@@ -143,7 +110,7 @@
                         <i class="fas fa-star"></i>
                         <i class="fas fa-star"></i>
                     </div>
-                    <p>"Best chocolate lava cake I've ever had. The service was impeccable from start to finish."</p>
+                    <p>"Exceptional desserts and outstanding service from start to finish. Highly recommended."</p>
                     <div class="reviewer">- Elena Vance</div>
                 </div>
             </div>
@@ -157,36 +124,29 @@
                 <h2 class="section-title">Visit Us</h2>
                 <div class="info-item">
                     <i class="fas fa-map-marker-alt"></i>
-                    <p>123 Culinary Avenue, Gastronomy District<br>New York, NY 10001</p>
+                    <p id="contact-address">Loading address...</p>
                 </div>
                 <div class="info-item">
                     <i class="fas fa-clock"></i>
-                    <div class="hours">
-                        <p>Monday - Thursday: 5:00 PM - 10:00 PM</p>
-                        <p>Friday - Saturday: 5:00 PM - 11:30 PM</p>
-                        <p>Sunday: 4:00 PM - 9:00 PM</p>
+                    <div class="hours" id="contact-hours">
+                        <!-- Populated via config.js -->
                     </div>
                 </div>
                 <div class="info-item">
                     <i class="fas fa-phone"></i>
-                    <p>+1 (212) 555-0198</p>
+                    <p id="contact-phone">Loading phone...</p>
                 </div>
                 <div class="social-links">
                     <a href="#"><i class="fab fa-instagram"></i></a>
                     <a href="#"><i class="fab fa-facebook"></i></a>
                     <a href="#"><i class="fab fa-twitter"></i></a>
                 </div>
-                <a href="https://wa.me/1234567890" class="btn-gold" style="margin-top: 2rem; display: inline-block;" target="_blank">
+                <a href="#" class="btn-gold wa-link" style="margin-top: 2rem; display: inline-block;" target="_blank">
                     <i class="fab fa-whatsapp"></i> Book a Table
                 </a>
             </div>
-            <div class="map-placeholder">
-                <!-- Map Placeholder -->
-                <div class="map-box">
-                    <i class="fas fa-map-marked-alt"></i>
-                    <p>Interactive Map Placeholder</p>
-                    <span>123 Culinary Avenue, NY</span>
-                </div>
+            <div class="map-container" id="map-container">
+                <!-- Google Maps embed inserted dynamically via config.js -->
             </div>
         </div>
     </section>
@@ -195,12 +155,13 @@
     <footer>
         <div class="container">
             <div class="footer-content">
-                <p>&copy; 2026 Gourmet Bites Restaurant. All rights reserved.</p>
+                <p>&copy; <span id="footer-year">2026</span> <span id="footer-name">Restaurant</span>. All rights reserved.</p>
                 <p>Designed with passion for fine dining.</p>
             </div>
         </div>
     </footer>
 
+    <script src="config.js"></script>
     <script src="script.js"></script>
 </body>
 </html>
